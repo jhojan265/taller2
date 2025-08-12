@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "titulo": "Elemento Uno",
+    "descripcion": "Descripción larga del elemento uno. Contiene mucha información para probar el ver más y ver menos.",
+    "urlImagen": "https://via.placeholder.com/150",
+    "mostrarTodo": false
+  },
+  {
+    "id": 2,
+    "titulo": "Elemento Dos",
+    "descripcion": "Segunda descripción que sirve de ejemplo para la lista y el detalle.",
+    "urlImagen": "https://via.placeholder.com/150",
+    "mostrarTodo": true
+  },
+  {
+    "id": 3,
+    "titulo": "Servicio Especial",
+    "descripcion": "Descripción del servicio especial que aparecerá en la lista de servicios.",
+    "urlImagen": "https://via.placeholder.com/150",
+    "mostrarTodo": false
+  }
+]

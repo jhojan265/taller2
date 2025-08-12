@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "username": "juan",
+    "password": "1234",
+    "nombre": "Juan Perez",
+    "email": "juan@mail.com",
+    "telefono": "3001112222"
+  },
+  {
+    "id": 2,
+    "username": "maria",
+    "password": "abcd",
+    "nombre": "María Gómez",
+    "email": "maria@mail.com",
+    "telefono": "3003334444"
+  }
+]
